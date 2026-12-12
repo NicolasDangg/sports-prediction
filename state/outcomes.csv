@@ -192,3 +192,7 @@ e66be09cbf07f4ca7b22ef19c32bcb30,tennis_atp_swiss_indoors,Jan-Lennard Struff,Nun
 cc4564f7b80beae29935d650d1ccb4cb,tennis_atp_vienna_open,Tommy Paul,Carlos Alcaraz,2026-10-30T14:34:26Z,Carlos Alcaraz,odds_api,2026-10-30T23:04:41+00:00
 69ae427eb9d45bc2bc6b0ad750e25934,tennis_atp_vienna_open,Alexander Zverev,Arthur Fery,2026-10-30T16:51:01Z,Alexander Zverev,odds_api,2026-10-30T23:04:41+00:00
 94ca068a80e8dbb6686fd96d402bde0e,tennis_atp_vienna_open,Matteo Berrettini,Alex de Minaur,2026-10-30T19:13:10Z,Alex de Minaur,odds_api,2026-10-30T23:04:41+00:00
+801891db3ea7475f18fd0a6454759397,soccer_epl,Fulham,Brentford,2026-12-12T15:00:00Z,Brentford,odds_api,2026-12-12T23:03:51+00:00
+719efb642d4e7a8c77f8eb9bd37e0039,soccer_epl,Ipswich Town,Newcastle United,2026-12-12T15:00:00Z,Newcastle United,odds_api,2026-12-12T23:03:51+00:00
+6531f078db2bf0b53d3ea3c067f0ea9d,soccer_epl,Liverpool,Leeds United,2026-12-12T15:00:00Z,Draw,odds_api,2026-12-12T23:03:51+00:00
+6f104e29ae14ebba34d3b1059afbb51b,soccer_epl,Manchester City,Chelsea,2026-12-12T17:30:00Z,Draw,odds_api,2026-12-12T23:03:51+00:00

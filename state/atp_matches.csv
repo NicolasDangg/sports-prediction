@@ -1300,7 +1300,6 @@ date,tournament,series,round,surface,p1,p2,winner,score,p1_before,p2_before,p1_a
 2025-07-14,Suisse Open Gstaad,ATP250,1st Round,Clay,Djere L.,Buse I.,Buse I.,6-7 6-1 4-6,1726.7,1475.4,1710.0,1554.5,0.8267,1.36,3.2
 2025-07-15,Los Cabos Open,ATP250,1st Round,Hard,Kovacevic A.,Habib H.,Kovacevic A.,6-1 3-6 6-3,1524.0,1512.3,1541.7,1472.1,0.5446,1.33,3.4
 2025-07-15,Suisse Open Gstaad,ATP250,1st Round,Clay,Comesana F.,Trungelliti M.,Comesana F.,6-3 6-4,1610.7,1526.3,1628.5,1509.3,0.6089,1.6,2.38
-2025-07-15,Suisse Open Gstaad,ATP250,1st Round,Clay,Hemery C.,Kym J.,Kym J.,5-7 6-4 5-7,1396.1,1484.8,1371.3,1521.5,0.4294,2.6,1.5
 2025-07-15,Suisse Open Gstaad,ATP250,1st Round,Clay,Landaluce M.,Goffin D.,Goffin D.,6-7 3-6,1386.6,1723.5,1377.6,1725.5,0.1281,1.6,2.25
 2025-07-15,Suisse Open Gstaad,ATP250,1st Round,Clay,Shevchenko A.,Wawrinka S.,Shevchenko A.,6-3 6-2,1600.1,1688.7,1620.0,1680.4,0.3457,2.0,1.83
 2025-07-15,Suisse Open Gstaad,ATP250,1st Round,Clay,Struff J.L.,Cerundolo J.M.,Cerundolo J.M.,3-6 6-3 3-6,1733.9,1608.1,1722.2,1635.8,0.7317,1.62,2.3
@@ -1329,7 +1328,6 @@ date,tournament,series,round,surface,p1,p2,winner,score,p1_before,p2_before,p1_a
 2025-07-17,Nordea Open,ATP250,2nd Round,Clay,Cerundolo F.,Navone M.,Cerundolo F.,6-3 6-3,1831.5,1712.8,1839.4,1700.8,0.6575,1.75,2.1
 2025-07-17,Nordea Open,ATP250,2nd Round,Clay,Ugo Carabelli C.,Van De Zandschulp B.,Ugo Carabelli C.,7-6 5-7 6-3,1607.8,1663.4,1633.3,1648.9,0.4945,2.0,1.83
 2025-07-17,Suisse Open Gstaad,ATP250,2nd Round,Clay,Goffin D.,Cerundolo J.M.,Cerundolo J.M.,7-5 4-6 1-6,1725.5,1635.8,1715.5,1661.4,0.6644,2.3,1.62
-2025-07-17,Suisse Open Gstaad,ATP250,2nd Round,Clay,Kym J.,Passaro F.,Kym J.,7-6 7-6,1521.5,1582.4,1575.3,1551.0,0.4303,2.2,1.62
 2025-07-17,Suisse Open Gstaad,ATP250,2nd Round,Clay,Shevchenko A.,Bublik A.,Bublik A.,2-6 3-6,1620.0,1810.1,1612.1,1815.2,0.3101,2.6,1.45
 2025-07-18,Los Cabos Open,ATP250,Quarterfinals,Hard,Duckworth J.,Walton A.,Walton A.,6-3 3-6 4-6,1588.7,1551.3,1575.0,1577.4,0.5708,2.25,1.67
 2025-07-18,Los Cabos Open,ATP250,Quarterfinals,Hard,Ficovich J.P.,Kovacevic A.,Kovacevic A.,3-6 1-6,1599.7,1560.3,1557.0,1580.4,0.5439,2.7,1.44
@@ -1340,7 +1338,6 @@ date,tournament,series,round,surface,p1,p2,winner,score,p1_before,p2_before,p1_a
 2025-07-18,Nordea Open,ATP250,Quarterfinals,Clay,Dzumhur D.,Cerundolo F.,Cerundolo F.,0-6 6-3 3-6,1629.1,1839.4,1624.1,1844.7,0.2444,5.0,1.14
 2025-07-18,Nordea Open,ATP250,Quarterfinals,Clay,Misolic F.,Ugo Carabelli C.,Ugo Carabelli C.,3-6 5-7,1717.9,1633.3,1686.5,1660.3,0.5998,1.85,1.9
 2025-07-18,Suisse Open Gstaad,ATP250,Quarterfinals,Clay,Burruchaga R.,Buse I.,Buse I.,3-6 6-3 1-6,1561.6,1619.0,1533.3,1655.4,0.4276,2.0,1.75
-2025-07-18,Suisse Open Gstaad,ATP250,Quarterfinals,Clay,Cazaux A.,Kym J.,Cazaux A.,7-6 3-6 7-5,1675.5,1575.3,1691.1,1544.0,0.4994,1.85,1.95
 2025-07-18,Suisse Open Gstaad,ATP250,Quarterfinals,Clay,Cerundolo J.M.,Ruud C.,Cerundolo J.M.,6-2 1-6 6-3,1661.4,1918.1,1694.4,1903.4,0.142,4.33,1.22
 2025-07-18,Suisse Open Gstaad,ATP250,Quarterfinals,Clay,Comesana F.,Bublik A.,Bublik A.,4-6 3-6,1653.8,1815.2,1640.9,1821.0,0.3811,2.3,1.62
 2025-07-19,Los Cabos Open,ATP250,Semifinals,Hard,Rublev A.,Kovacevic A.,Kovacevic A.,6-3 4-6 4-6,1853.4,1580.4,1839.8,1610.1,0.8035,1.22,4.0
@@ -1602,7 +1599,6 @@ date,tournament,series,round,surface,p1,p2,winner,score,p1_before,p2_before,p1_a
 2025-08-24,US Open,Grand Slam,1st Round,Hard,Giron M.,Navone M.,Giron M.,6-0 7-5 4-6 5-7 6-4,1717.5,1676.3,1727.1,1661.0,0.6266,2.0,1.8
 2025-08-24,US Open,Grand Slam,1st Round,Hard,Griekspoor T.,Mannarino A.,Mannarino A.,5-7 4-6 0-6,1827.3,1695.4,1811.0,1705.7,0.66,1.62,2.3
 2025-08-24,US Open,Grand Slam,1st Round,Hard,Hijikata R.,Darderi L.,Darderi L.,2-6 1-6 2-6,1582.5,1779.2,1574.3,1787.0,0.5266,2.38,1.57
-2025-08-24,US Open,Grand Slam,1st Round,Hard,Kym J.,Quinn E.,Kym J.,6-3 6-2 3-6 7-6,1544.0,1626.9,1595.3,1597.5,0.4174,2.2,1.67
 2025-08-24,US Open,Grand Slam,1st Round,Hard,Lehecka J.,Coric B.,Lehecka J.,3-6 6-4 7-6 6-1,1897.4,1619.0,1901.8,1615.9,0.8161,1.13,6.0
 2025-08-24,US Open,Grand Slam,1st Round,Hard,Llamas Ruiz P.,Carreno Busta P.,Carreno Busta P.,6-7 4-6 2-6,1668.3,1737.3,1641.8,1744.9,0.3317,2.5,1.53
 2025-08-24,US Open,Grand Slam,1st Round,Hard,Machac T.,Nardi L.,Machac T.,6-3 6-1 6-1,1856.0,1599.5,1861.9,1591.6,0.8392,1.4,3.0
@@ -3506,7 +3502,6 @@ date,tournament,series,round,surface,p1,p2,winner,score,p1_before,p2_before,p1_a
 2026-07-14,Suisse Open Gstaad,ATP250,1st Round,Clay,Cerundolo J.M.,Kolar Z.,Cerundolo J.M.,4-6 6-3 6-4,1675.5,1526.3,1685.8,1501.6,0.6604,1.17,5.0
 2026-07-14,Suisse Open Gstaad,ATP250,1st Round,Clay,Cina F.,Halys Q.,Halys Q.,3-6 6-3 6-7,1478.6,1654.2,1461.0,1661.3,0.2713,2.0,1.8
 2026-07-14,Suisse Open Gstaad,ATP250,1st Round,Clay,Faria J.,Wawrinka S.,Faria J.,6-7 6-4 6-4,1616.1,1666.9,1645.1,1659.4,0.4297,1.44,2.75
-2026-07-14,Suisse Open Gstaad,ATP250,1st Round,Clay,Kym J.,Dietrich D.,Kym J.,7-6 2-6 7-6,1642.3,1500.0,1665.0,1467.9,0.6323,1.62,2.3
 2026-07-14,Suisse Open Gstaad,ATP250,1st Round,Clay,Martinez P.,Hanfmann Y.,Hanfmann Y.,6-7 1-6,1541.1,1722.8,1535.0,1729.0,0.2977,3.5,1.3
 2026-07-14,Suisse Open Gstaad,ATP250,1st Round,Clay,Tsitsipas S.,Buse I.,Tsitsipas S.,6-4 6-4,1790.0,1754.7,1797.3,1734.0,0.6123,2.2,1.67
 2026-07-15,Croatia Open,ATP250,2nd Round,Clay,Cobolli F.,Burruchaga R.,Burruchaga R.,2-6 4-6,1862.5,1607.1,1841.6,1647.8,0.8085,1.36,3.2
@@ -4225,56 +4220,63 @@ date,tournament,series,round,surface,p1,p2,winner,score,p1_before,p2_before,p1_a
 2026-10-25,Almaty Open,ATP250,The Final,Hard,Basilashvili N.,Medvedev D.,Medvedev D.,7-6 1-6 3-6,1668.2,1948.7,1665.0,1951.3,0.1514,4.33,1.22
 2026-10-25,European Open,ATP250,The Final,Hard,Struff J.L.,Griekspoor T.,Griekspoor T.,6-4 3-6 4-6,1761.0,1735.4,1752.1,1747.3,0.4469,2.1,1.73
 2026-10-25,Lyon Open,ATP250,The Final,Hard,Musetti L.,Fritz T.,Musetti L.,6-3 6-4,1900.7,1937.8,1911.8,1928.9,0.421,2.63,1.5
-2026-10-26,ATP Swiss Indoors Basel,,,Hard,Vacherot V.,Navone M.,Vacherot V.,,1784.1,1727.1,1800.3,1715.2,0.6526,,
-2026-10-26,ATP Swiss Indoors Basel,,,Hard,Altmaier D.,Cerundolo J.M.,Altmaier D.,,1701.7,1665.5,1712.2,1651.3,0.5537,,
-2026-10-26,ATP Swiss Indoors Basel,,,Hard,Rune H.,Halys Q.,Rune H.,,1875.6,1752.7,1882.7,1744.4,0.7132,,
-2026-10-26,ATP Swiss Indoors Basel,,,Hard,Stricker D.,Ruud C.,Ruud C.,,1677.3,1894.7,1667.9,1898.5,0.2764,,
-2026-10-26,ATP Vienna Open,,,Hard,Berrettini M.,Etcheverry T.,Berrettini M.,,1787.5,1666.9,1794.1,1659.3,0.6631,,
-2026-10-26,ATP Vienna Open,,,Hard,Machac T.,De Minaur A.,De Minaur A.,,1758.7,1916.1,1750.8,1921.0,0.2875,,
-2026-10-26,ATP Vienna Open,,,Hard,Mensik J.,Neumayer L.,Mensik J.,,1867.7,1412.8,1869.6,1407.6,0.9108,,
-2026-10-26,ATP Vienna Open,,,Hard,Darderi L.,Arnaldi M.,Darderi L.,,1751.7,1666.3,1761.5,1656.2,0.5658,,
-2026-10-26,ATP Vienna Open,,,Hard,Van Assche L.,Tien L.,Tien L.,,1664.5,1864.0,1656.1,1871.3,0.1993,,
-2026-10-27,ATP Swiss Indoors Basel,,,Hard,Hurkacz H.,Bergs Z.,Hurkacz H.,,1871.3,1763.4,1877.8,1753.7,0.6519,,
-2026-10-27,ATP Swiss Indoors Basel,,,Hard,Tabilo A.,Jodar R.,Jodar R.,,1732.9,1960.4,1727.6,1968.6,0.2467,,
-2026-10-27,ATP Swiss Indoors Basel,,,Hard,Kym J.,Rinderknech A.,Kym J.,,1642.1,1741.1,1686.6,1726.6,0.3526,,
-2026-10-27,ATP Swiss Indoors Basel,,,Hard,Mpetshi Perricard G.,Fils A.,Fils A.,,1493.3,1973.5,1487.5,1975.1,0.077,,
-2026-10-27,ATP Swiss Indoors Basel,,,Hard,Michelsen A.,Van De Zandschulp B.,Michelsen A.,,1804.4,1765.2,1815.6,1755.5,0.5607,,
-2026-10-27,ATP Swiss Indoors Basel,,,Hard,Shelton B.,Kovacevic A.,Shelton B.,,1953.2,1576.8,1955.5,1573.8,0.9032,,
-2026-10-27,ATP Swiss Indoors Basel,,,Hard,Wawrinka S.,Lehecka J.,Lehecka J.,,1650.3,1884.3,1647.6,1889.1,0.2608,,
-2026-10-27,ATP Vienna Open,,,Hard,Paul T.,Rublev A.,Paul T.,,1913.3,1808.5,1919.8,1803.0,0.6421,,
-2026-10-27,ATP Vienna Open,,,Hard,Mannarino A.,Buse I.,Mannarino A.,,1686.5,1738.6,1694.9,1715.3,0.5222,,
-2026-10-27,ATP Vienna Open,,,Hard,Khachanov K.,Alcaraz C.,Alcaraz C.,,1804.2,2209.1,1802.7,2210.7,0.1044,,
-2026-10-27,ATP Vienna Open,,,Hard,Zverev A.,Landaluce M.,Zverev A.,,2058.0,1540.1,2058.7,1538.0,0.9457,,
-2026-10-27,ATP Vienna Open,,,Hard,Norrie C.,Cerundolo F.,Norrie C.,,1760.0,1835.4,1770.7,1822.7,0.3993,,
-2026-10-27,ATP Vienna Open,,,Hard,Cobolli F.,Dimitrov G.,Cobolli F.,,1833.7,1859.4,1847.1,1851.8,0.3884,,
-2026-10-28,ATP Swiss Indoors Basel,,,Hard,Hanfmann Y.,Struff J.L.,Struff J.L.,,1725.3,1752.1,1714.6,1759.8,0.4839,,
-2026-10-28,ATP Swiss Indoors Basel,,,Hard,Bertola R.,Shapovalov D.,Shapovalov D.,,1456.0,1775.2,1443.4,1777.6,0.1266,,
-2026-10-28,ATP Swiss Indoors Basel,,,Hard,Borges N.,Ruud C.,Borges N.,,1771.1,1898.5,1787.6,1887.0,0.3575,,
-2026-10-28,ATP Swiss Indoors Basel,,,Hard,Djokovic N.,Humbert U.,Djokovic N.,,2126.0,1764.8,2127.3,1762.6,0.8941,,
-2026-10-28,ATP Swiss Indoors Basel,,,Hard,Fritz T.,Hijikata R.,Fritz T.,,1928.9,1645.7,1931.6,1640.9,0.8211,,
-2026-10-28,ATP Swiss Indoors Basel,,,Hard,Hurkacz H.,Rune H.,Rune H.,,1877.8,1882.7,1868.6,1893.4,0.4845,,
-2026-10-28,ATP Vienna Open,,,Hard,Merida Aguilar D.,Medvedev D.,Medvedev D.,,1800.8,1951.3,1786.4,1955.8,0.2552,,
-2026-10-28,ATP Vienna Open,,,Hard,Griekspoor T.,Nakashima B.,Griekspoor T.,,1747.3,1845.7,1761.4,1832.3,0.403,,
-2026-10-28,ATP Vienna Open,,,Hard,Musetti L.,Tiafoe F.,Musetti L.,,1911.8,1905.7,1921.7,1897.3,0.4762,,
-2026-10-28,ATP Vienna Open,,,Hard,Mensik J.,Mannarino A.,Mannarino A.,,1869.6,1694.9,1849.3,1705.6,0.733,,
-2026-10-28,ATP Vienna Open,,,Hard,Rodionov J.,Basilashvili N.,Basilashvili N.,,1563.3,1665.0,1547.6,1672.0,0.4033,,
-2026-10-28,ATP Vienna Open,,,Hard,Tien L.,De Minaur A.,De Minaur A.,,1871.3,1921.0,1858.3,1928.3,0.4201,,
-2026-10-29,ATP Swiss Indoors Basel,,,Hard,Vacherot V.,Jodar R.,Vacherot V.,,1800.3,1968.6,1828.1,1940.9,0.2921,,
-2026-10-29,ATP Swiss Indoors Basel,,,Hard,Michelsen A.,Fils A.,Fils A.,,1815.6,1975.1,1808.4,1982.3,0.338,,
-2026-10-29,ATP Swiss Indoors Basel,,,Hard,Altmaier D.,Lehecka J.,Lehecka J.,,1712.2,1889.1,1706.0,1895.1,0.2476,,
-2026-10-29,ATP Swiss Indoors Basel,,,Hard,Fritz T.,Shapovalov D.,Fritz T.,,1931.6,1777.6,1936.2,1772.4,0.6569,,
-2026-10-29,ATP Swiss Indoors Basel,,,Hard,Djokovic N.,Struff J.L.,Struff J.L.,,2127.3,1759.8,2117.1,1774.7,0.9179,,
-2026-10-29,ATP Swiss Indoors Basel,,,Hard,Shelton B.,Kym J.,Kym J.,,1955.5,1686.6,1937.0,1742.4,0.838,,
-2026-10-29,ATP Vienna Open,,,Hard,Paul T.,Darderi L.,Paul T.,,1919.8,1761.5,1925.1,1754.1,0.7599,,
-2026-10-29,ATP Vienna Open,,,Hard,Norrie C.,Medvedev D.,Medvedev D.,,1770.7,1955.8,1766.2,1959.7,0.2287,,
-2026-10-29,ATP Vienna Open,,,Hard,Basilashvili N.,Alcaraz C.,Alcaraz C.,,1672.0,2210.7,1671.2,2211.6,0.0517,,
-2026-10-29,ATP Vienna Open,,,Hard,Fery A.,Musetti L.,Fery A.,,1702.5,1921.7,1740.1,1906.0,0.1963,,
-2026-10-29,ATP Vienna Open,,,Hard,Zverev A.,Griekspoor T.,Zverev A.,,2058.7,1761.4,2060.8,1758.1,0.8159,,
-2026-10-30,ATP Swiss Indoors Basel,,,Hard,Rune H.,Vacherot V.,Vacherot V.,,1893.4,1828.1,1880.6,1850.7,0.6103,,
-2026-10-30,ATP Swiss Indoors Basel,,,Hard,Fritz T.,Fils A.,Fritz T.,,1936.2,1982.3,1945.3,1967.9,0.4578,,
-2026-10-30,ATP Swiss Indoors Basel,,,Hard,Kym J.,Lehecka J.,Lehecka J.,,1742.4,1895.1,1723.1,1901.8,0.3102,,
-2026-10-30,ATP Swiss Indoors Basel,,,Hard,Struff J.L.,Borges N.,Struff J.L.,,1774.7,1787.6,1783.3,1774.9,0.4545,,
-2026-10-30,ATP Vienna Open,,,Hard,Mannarino A.,Medvedev D.,Medvedev D.,,1705.6,1959.7,1702.8,1962.6,0.1805,,
-2026-10-30,ATP Vienna Open,,,Hard,Paul T.,Alcaraz C.,Alcaraz C.,,1925.1,2211.6,1922.2,2214.6,0.1754,,
-2026-10-30,ATP Vienna Open,,,Hard,Zverev A.,Fery A.,Zverev A.,,2060.8,1740.1,2062.8,1733.6,0.8855,,
-2026-10-30,ATP Vienna Open,,,Hard,Berrettini M.,De Minaur A.,De Minaur A.,,1794.1,1928.3,1787.9,1933.7,0.2866,,
+2026-10-26,Swiss Indoors,ATP500,1st Round,Hard,Brunold M.,Borges N.,Borges N.,3-6 1-6,1500.0,1771.1,1481.8,1775.3,0.2004,2.75,1.44
+2026-10-26,Swiss Indoors,ATP500,1st Round,Hard,Cerundolo J.M.,Altmaier D.,Altmaier D.,7-6 6-7 4-6,1665.5,1701.7,1651.3,1712.2,0.4463,1.73,2.1
+2026-10-26,Swiss Indoors,ATP500,1st Round,Hard,Rune H.,Halys Q.,Rune H.,6-4 6-7 7-6,1875.6,1752.7,1882.7,1744.4,0.7132,1.91,1.91
+2026-10-26,Swiss Indoors,ATP500,1st Round,Hard,Stricker D.,Ruud C.,Ruud C.,6-4 5-7 3-6,1677.3,1894.7,1667.9,1898.5,0.2764,3.0,1.4
+2026-10-26,Swiss Indoors,ATP500,1st Round,Hard,Vacherot V.,Navone M.,Vacherot V.,6-3 7-6,1784.1,1727.1,1800.3,1715.2,0.6526,1.5,2.63
+2026-10-26,Vienna Open,ATP500,1st Round,Hard,Darderi L.,Arnaldi M.,Darderi L.,7-5 6-2,1751.7,1666.3,1761.5,1656.2,0.5658,2.1,1.73
+2026-10-26,Vienna Open,ATP500,1st Round,Hard,De Minaur A.,Machac T.,De Minaur A.,1-6 6-4 6-3,1916.1,1758.7,1921.0,1750.8,0.7125,1.36,3.2
+2026-10-26,Vienna Open,ATP500,1st Round,Hard,Etcheverry T.,Berrettini M.,Berrettini M.,3-6 4-6,1666.9,1787.5,1659.3,1794.1,0.3369,2.5,1.53
+2026-10-26,Vienna Open,ATP500,1st Round,Hard,Neumayer L.,Mensik J.,Mensik J.,2-6 2-6,1412.8,1867.7,1407.6,1869.6,0.0892,5.5,1.14
+2026-10-26,Vienna Open,ATP500,1st Round,Hard,Van Assche L.,Tien L.,Tien L.,3-6 1-6,1664.5,1864.0,1656.1,1871.3,0.1993,3.0,1.4
+2026-10-27,Swiss Indoors,ATP500,1st Round,Hard,Hurkacz H.,Bergs Z.,Hurkacz H.,3-6 6-3 6-4,1871.3,1763.4,1877.8,1753.7,0.6519,1.53,2.5
+2026-10-27,Swiss Indoors,ATP500,1st Round,Hard,Kovacevic A.,Shelton B.,Shelton B.,7-6 6-7 6-7,1576.8,1953.2,1573.8,1955.5,0.0968,5.0,1.17
+2026-10-27,Swiss Indoors,ATP500,1st Round,Hard,Lehecka J.,Wawrinka S.,Lehecka J.,7-5 7-6,1884.3,1650.3,1889.1,1647.6,0.7392,1.14,5.5
+2026-10-27,Swiss Indoors,ATP500,1st Round,Hard,Michelsen A.,Van De Zandschulp B.,Michelsen A.,5-7 6-3 6-3,1804.4,1765.2,1815.6,1755.5,0.5607,1.53,2.5
+2026-10-27,Swiss Indoors,ATP500,1st Round,Hard,Mpetshi G.,Fils A.,Fils A.,6-7 5-7,1588.7,1973.5,1585.6,1976.1,0.1152,4.33,1.22
+2026-10-27,Swiss Indoors,ATP500,1st Round,Hard,Tabilo A.,Jodar R.,Jodar R.,4-6 2-6,1732.9,1960.4,1727.6,1968.6,0.2467,3.5,1.3
+2026-10-27,Vienna Open,ATP500,1st Round,Hard,Alcaraz C.,Khachanov K.,Alcaraz C.,6-4 7-6,2209.1,1804.2,2210.7,1802.7,0.8956,1.2,4.5
+2026-10-27,Vienna Open,ATP500,1st Round,Hard,Buse I.,Mannarino A.,Mannarino A.,6-0 5-7 4-6,1738.6,1686.5,1715.3,1694.9,0.4778,2.5,1.53
+2026-10-27,Vienna Open,ATP500,1st Round,Hard,Dimitrov G.,Cobolli F.,Cobolli F.,4-6 6-3 3-6,1859.4,1833.7,1851.8,1847.1,0.6116,3.0,1.4
+2026-10-27,Vienna Open,ATP500,1st Round,Hard,Landaluce M.,Zverev A.,Zverev A.,5-7 6-3 6-7,1540.1,2058.0,1538.0,2058.7,0.0543,8.0,1.08
+2026-10-27,Vienna Open,ATP500,1st Round,Hard,Norrie C.,Cerundolo F.,Norrie C.,6-4 6-1,1760.0,1835.4,1770.7,1822.7,0.3993,2.75,1.44
+2026-10-27,Vienna Open,ATP500,1st Round,Hard,Paul T.,Rublev A.,Paul T.,7-5 6-2,1913.3,1808.5,1919.8,1803.0,0.6421,1.73,2.1
+2026-10-27,ATP Swiss Indoors Basel,,,Hard,Mpetshi Perricard G.,Fils A.,Fils A.,,1493.3,1976.1,1487.5,1977.6,0.0756,,
+2026-10-28,Swiss Indoors,ATP500,1st Round,Hard,Fritz T.,Hijikata R.,Fritz T.,6-4 7-6,1928.9,1645.7,1931.6,1640.9,0.8211,1.1,7.0
+2026-10-28,Swiss Indoors,ATP500,1st Round,Hard,Hanfmann Y.,Struff J.L.,Struff J.L.,4-6 3-6,1725.3,1752.1,1714.6,1759.8,0.4839,2.0,1.8
+2026-10-28,Swiss Indoors,ATP500,1st Round,Hard,Humbert U.,Djokovic N.,Djokovic N.,6-4 3-6 4-6,1764.8,2126.0,1762.6,2127.3,0.1059,3.2,1.36
+2026-10-28,Swiss Indoors,ATP500,1st Round,Hard,Shapovalov D.,Bertola R.,Shapovalov D.,6-4 6-2,1775.2,1456.0,1777.6,1443.4,0.8734,1.3,3.5
+2026-10-28,Swiss Indoors,ATP500,2nd Round,Hard,Rune H.,Hurkacz H.,Rune H.,3-6 6-3 7-6,1882.7,1877.8,1893.4,1868.6,0.5155,2.63,1.5
+2026-10-28,Swiss Indoors,ATP500,2nd Round,Hard,Ruud C.,Borges N.,Borges N.,6-1 3-6 4-6,1898.5,1775.3,1887.1,1791.6,0.6351,1.53,2.5
+2026-10-28,Vienna Open,ATP500,1st Round,Hard,Griekspoor T.,Nakashima B.,Griekspoor T.,6-1 4-6 7-6,1747.3,1845.7,1761.4,1832.3,0.403,2.63,1.5
+2026-10-28,Vienna Open,ATP500,1st Round,Hard,Merida Aguilar D.,Medvedev D.,Medvedev D.,6-7 1-6,1800.8,1951.3,1786.4,1955.8,0.2552,4.33,1.22
+2026-10-28,Vienna Open,ATP500,1st Round,Hard,Musetti L.,Tiafoe F.,Musetti L.,7-6 7-5,1911.8,1905.7,1921.7,1897.3,0.4762,2.1,1.73
+2026-10-28,Vienna Open,ATP500,1st Round,Hard,Rodionov J.,Basilashvili N.,Basilashvili N.,6-7 1-6,1563.3,1665.0,1547.6,1672.0,0.4033,2.3,1.62
+2026-10-28,Vienna Open,ATP500,2nd Round,Hard,Mannarino A.,Mensik J.,Mannarino A.,6-4 7-5,1694.9,1869.6,1705.6,1849.3,0.267,5.0,1.17
+2026-10-28,Vienna Open,ATP500,2nd Round,Hard,Tien L.,De Minaur A.,De Minaur A.,4-6 2-6,1871.3,1921.0,1858.3,1928.3,0.4201,2.0,1.8
+2026-10-29,Swiss Indoors,ATP500,2nd Round,Hard,Altmaier D.,Lehecka J.,Lehecka J.,5-7 4-6,1712.2,1889.1,1706.0,1895.1,0.2476,5.5,1.14
+2026-10-29,Swiss Indoors,ATP500,2nd Round,Hard,Djokovic N.,Struff J.L.,Struff J.L.,7-6 5-7 6-7,2127.3,1759.8,2117.1,1774.7,0.9179,1.25,4.0
+2026-10-29,Swiss Indoors,ATP500,2nd Round,Hard,Fils A.,Michelsen A.,Fils A.,4-6 6-3 7-6,1977.6,1815.6,1984.7,1808.5,0.6663,1.44,2.75
+2026-10-29,Swiss Indoors,ATP500,2nd Round,Hard,Fritz T.,Shapovalov D.,Fritz T.,6-4 6-3,1931.6,1777.6,1936.2,1772.4,0.6569,1.44,2.75
+2026-10-29,Swiss Indoors,ATP500,2nd Round,Hard,Jodar R.,Vacherot V.,Vacherot V.,6-7 6-2 6-7,1968.6,1800.3,1940.9,1828.1,0.7079,1.33,3.4
+2026-10-29,Swiss Indoors,ATP500,2nd Round,Hard,Kym J.,Shelton B.,Kym J.,6-3 6-7 7-6,1686.6,1955.5,1742.4,1937.0,0.162,4.0,1.25
+2026-10-29,Vienna Open,ATP500,2nd Round,Hard,Alcaraz C.,Basilashvili N.,Alcaraz C.,6-1 7-6,2210.7,1672.0,2211.6,1671.2,0.9483,1.08,8.0
+2026-10-29,Vienna Open,ATP500,2nd Round,Hard,Darderi L.,Paul T.,Paul T.,1-6 1-6,1761.5,1919.8,1754.1,1925.1,0.2401,4.0,1.25
+2026-10-29,Vienna Open,ATP500,2nd Round,Hard,Medvedev D.,Norrie C.,Medvedev D.,4-6 6-3 7-6,1955.8,1770.7,1959.7,1766.2,0.7713,1.2,4.5
+2026-10-29,Vienna Open,ATP500,2nd Round,Hard,Musetti L.,Fery A.,Fery A.,4-6 7-5 4-6,1921.7,1702.5,1906.0,1740.1,0.8037,1.3,3.5
+2026-10-29,Vienna Open,ATP500,2nd Round,Hard,Zverev A.,Griekspoor T.,Zverev A.,6-4 7-5,2058.7,1761.4,2060.8,1758.1,0.8159,1.29,3.75
+2026-10-30,Swiss Indoors,ATP500,Quarterfinals,Hard,Borges N.,Struff J.L.,Struff J.L.,2-6 3-6,1791.6,1774.7,1778.9,1783.4,0.5531,2.0,1.8
+2026-10-30,Swiss Indoors,ATP500,Quarterfinals,Hard,Lehecka J.,Kym J.,Lehecka J.,6-4 6-2,1895.1,1742.4,1901.8,1723.1,0.6898,1.33,3.4
+2026-10-30,Swiss Indoors,ATP500,Quarterfinals,Hard,Rune H.,Vacherot V.,Vacherot V.,3-6 6-3 3-6,1893.4,1828.1,1880.6,1850.7,0.6103,1.67,2.2
+2026-10-30,Vienna Open,ATP500,Quarterfinals,Hard,Alcaraz C.,Paul T.,Alcaraz C.,6-4 7-6,2211.6,1925.1,2214.6,1922.2,0.8246,1.25,4.0
+2026-10-30,Vienna Open,ATP500,Quarterfinals,Hard,De Minaur A.,Berrettini M.,De Minaur A.,7-6 6-2,1928.3,1794.1,1933.7,1787.9,0.7134,1.4,3.0
+2026-10-30,Vienna Open,ATP500,Quarterfinals,Hard,Fery A.,Zverev A.,Zverev A.,0-6 2-6,1740.1,2060.8,1733.6,2062.8,0.1145,6.5,1.11
+2026-10-30,Vienna Open,ATP500,Quarterfinals,Hard,Mannarino A.,Medvedev D.,Medvedev D.,2-6 3-6,1705.6,1959.7,1702.8,1962.6,0.1805,4.5,1.2
+2026-10-30,ATP Swiss Indoors Basel,,,Hard,Fritz T.,Fils A.,Fritz T.,,1936.2,1984.7,1945.3,1970.3,0.4533,,
+2026-10-31,Swiss Indoors,ATP500,Semifinals,Hard,Struff J.L.,Lehecka J.,Lehecka J.,6-3 5-7 4-6,1783.4,1901.8,1777.8,1909.4,0.3084,2.75,1.44
+2026-10-31,Swiss Indoors,ATP500,Semifinals,Hard,Vacherot V.,Fritz T.,Vacherot V.,7-6 6-3,1850.7,1945.3,1874.7,1935.2,0.364,3.5,1.3
+2026-10-31,Vienna Open,ATP500,Semifinals,Hard,De Minaur A.,Zverev A.,De Minaur A.,6-4 1-6 7-6,1933.7,2062.8,1945.1,2053.2,0.3456,3.2,1.36
+2026-10-31,Vienna Open,ATP500,Semifinals,Hard,Medvedev D.,Alcaraz C.,Alcaraz C.,4-6 6-7,1962.6,2214.6,1959.7,2218.3,0.2367,3.0,1.4
+2026-11-01,Swiss Indoors,ATP500,The Final,Hard,Vacherot V.,Lehecka J.,Vacherot V.,2-6 6-3 6-3,1874.7,1909.4,1895.4,1896.9,0.4434,2.63,1.5
+2026-11-01,Vienna Open,ATP500,The Final,Hard,De Minaur A.,Alcaraz C.,Alcaraz C.,1-6 4-6,1945.1,2218.3,1942.2,2221.5,0.202,4.5,1.2

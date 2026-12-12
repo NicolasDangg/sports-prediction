@@ -1,20 +1,20 @@
 date,team,elo,kind
-2024-08-15,Bournemouth,1441.2,reset
-2024-08-15,Everton,1458.5,reset
-2024-08-15,Brentford,1463.3,reset
-2024-08-15,Aston Villa,1551.9,reset
-2024-08-15,Arsenal,1693.1,reset
-2024-08-15,Newcastle,1556.9,reset
-2024-08-15,Chelsea,1552.5,reset
-2024-08-15,Brighton,1481.1,reset
-2024-08-15,Man City,1760.6,reset
 2024-08-15,Fulham,1463.9,reset
-2024-08-15,Ipswich,1334.8,reset
+2024-08-15,Man United,1546.4,reset
+2024-08-15,Everton,1458.5,reset
+2024-08-15,Newcastle,1556.9,reset
 2024-08-15,Crystal Palace,1504.2,reset
 2024-08-15,Liverpool,1669.8,reset
-2024-08-15,Tottenham,1545.4,reset
+2024-08-15,Aston Villa,1551.9,reset
+2024-08-15,Man City,1760.6,reset
+2024-08-15,Chelsea,1552.5,reset
+2024-08-15,Ipswich,1334.8,reset
+2024-08-15,Arsenal,1693.1,reset
 2024-08-15,Nott'm Forest,1404.6,reset
-2024-08-15,Man United,1546.4,reset
+2024-08-15,Brentford,1463.3,reset
+2024-08-15,Tottenham,1545.4,reset
+2024-08-15,Brighton,1481.1,reset
+2024-08-15,Bournemouth,1441.2,reset
 2024-08-16,Man United,1551.3,match
 2024-08-16,Fulham,1459.0,match
 2024-08-17,Ipswich,1331.4,match
@@ -623,23 +623,23 @@ date,team,elo,kind
 2025-05-25,Tottenham,1456.3,match
 2025-05-25,Brighton,1532.7,match
 2025-05-25,Brentford,1506.8,match
-2025-08-14,Bournemouth,1505.2,reset
+2025-08-14,Fulham,1485.2,reset
+2025-08-14,Man United,1467.7,reset
 2025-08-14,Everton,1490.6,reset
-2025-08-14,Brentford,1506.1,reset
+2025-08-14,Newcastle,1567.1,reset
+2025-08-14,Leeds,1295.4,reset
 2025-08-14,Aston Villa,1562.2,reset
 2025-08-14,Sunderland,1295.4,reset
-2025-08-14,Leeds,1295.4,reset
-2025-08-14,Arsenal,1671.9,reset
-2025-08-14,Newcastle,1567.1,reset
-2025-08-14,Chelsea,1576.6,reset
-2025-08-14,Brighton,1529.5,reset
-2025-08-14,Man City,1680.5,reset
-2025-08-14,Fulham,1485.2,reset
 2025-08-14,Liverpool,1686.6,reset
 2025-08-14,Crystal Palace,1531.1,reset
-2025-08-14,Tottenham,1460.7,reset
+2025-08-14,Man City,1680.5,reset
+2025-08-14,Chelsea,1576.6,reset
+2025-08-14,Arsenal,1671.9,reset
 2025-08-14,Nott'm Forest,1501.2,reset
-2025-08-14,Man United,1467.7,reset
+2025-08-14,Brentford,1506.1,reset
+2025-08-14,Tottenham,1460.7,reset
+2025-08-14,Brighton,1529.5,reset
+2025-08-14,Bournemouth,1505.2,reset
 2025-08-15,Liverpool,1691.5,match
 2025-08-15,Bournemouth,1500.3,match
 2025-08-16,Aston Villa,1561.5,match
@@ -1286,26 +1286,26 @@ date,team,elo,kind
 2026-05-24,Tottenham,1434.2,match
 2026-05-24,Everton,1477.0,match
 2026-05-24,Leeds,1410.6,match
-2026-08-20,Hull,1366.2,reset
-2026-08-20,Bournemouth,1539.9,reset
-2026-08-20,Everton,1479.3,reset
-2026-08-20,Brentford,1508.5,reset
-2026-08-20,Aston Villa,1554.0,reset
-2026-08-20,Leeds,1419.5,reset
-2026-08-20,Sunderland,1418.4,reset
-2026-08-20,Arsenal,1689.6,reset
-2026-08-20,Newcastle,1511.7,reset
-2026-08-20,Chelsea,1519.0,reset
-2026-08-20,Brighton,1518.4,reset
-2026-08-20,Man City,1675.3,reset
 2026-08-20,Fulham,1488.6,reset
-2026-08-20,Coventry,1366.2,reset
-2026-08-20,Ipswich,1366.2,reset
+2026-08-20,Hull,1366.2,reset
+2026-08-20,Man United,1570.6,reset
+2026-08-20,Everton,1479.3,reset
+2026-08-20,Newcastle,1511.7,reset
+2026-08-20,Leeds,1419.5,reset
 2026-08-20,Crystal Palace,1477.7,reset
 2026-08-20,Liverpool,1597.0,reset
-2026-08-20,Tottenham,1440.8,reset
+2026-08-20,Sunderland,1418.4,reset
+2026-08-20,Aston Villa,1554.0,reset
+2026-08-20,Man City,1675.3,reset
+2026-08-20,Coventry,1366.2,reset
+2026-08-20,Chelsea,1519.0,reset
+2026-08-20,Ipswich,1366.2,reset
+2026-08-20,Arsenal,1689.6,reset
 2026-08-20,Nott'm Forest,1493.3,reset
-2026-08-20,Man United,1570.6,reset
+2026-08-20,Brentford,1508.5,reset
+2026-08-20,Tottenham,1440.8,reset
+2026-08-20,Brighton,1518.4,reset
+2026-08-20,Bournemouth,1539.9,reset
 2026-08-21,Arsenal,1692.5,match
 2026-08-21,Coventry,1363.3,match
 2026-08-22,Hull,1382.4,match
@@ -1466,3 +1466,123 @@ date,team,elo,kind
 2026-10-25,Bournemouth,1535.8,match
 2026-10-25,Sunderland,1399.2,match
 2026-10-25,Leeds,1446.2,match
+2026-10-31,Chelsea,1533.2,match
+2026-10-31,Man United,1522.1,match
+2026-10-31,Bournemouth,1543.0,match
+2026-10-31,Leeds,1439.0,match
+2026-10-31,Brentford,1527.5,match
+2026-10-31,Nott'm Forest,1458.4,match
+2026-10-31,Coventry,1369.3,match
+2026-10-31,Sunderland,1387.9,match
+2026-10-31,Hull,1388.5,match
+2026-10-31,Ipswich,1378.0,match
+2026-10-31,Man City,1688.1,match
+2026-10-31,Brighton,1570.3,match
+2026-10-31,Tottenham,1456.0,match
+2026-10-31,Crystal Palace,1438.7,match
+2026-10-31,Aston Villa,1544.2,match
+2026-10-31,Fulham,1473.7,match
+2026-11-01,Liverpool,1600.8,match
+2026-11-01,Arsenal,1704.9,match
+2026-11-02,Newcastle,1489.4,match
+2026-11-02,Everton,1487.0,match
+2026-11-06,Everton,1493.5,match
+2026-11-06,Coventry,1362.8,match
+2026-11-07,Leeds,1446.0,match
+2026-11-07,Tottenham,1449.0,match
+2026-11-07,Arsenal,1706.6,match
+2026-11-07,Hull,1386.8,match
+2026-11-07,Fulham,1473.2,match
+2026-11-07,Newcastle,1489.9,match
+2026-11-07,Nott'm Forest,1475.2,match
+2026-11-07,Man City,1671.3,match
+2026-11-08,Brighton,1578.9,match
+2026-11-08,Brentford,1518.8,match
+2026-11-08,Crystal Palace,1431.3,match
+2026-11-08,Liverpool,1608.3,match
+2026-11-08,Ipswich,1373.1,match
+2026-11-08,Bournemouth,1547.9,match
+2026-11-08,Sunderland,1397.6,match
+2026-11-08,Chelsea,1523.5,match
+2026-11-08,Man United,1521.7,match
+2026-11-08,Aston Villa,1544.6,match
+2026-11-21,Man City,1666.8,match
+2026-11-21,Fulham,1477.6,match
+2026-11-21,Aston Villa,1540.9,match
+2026-11-21,Sunderland,1401.3,match
+2026-11-21,Bournemouth,1555.6,match
+2026-11-21,Nott'm Forest,1467.5,match
+2026-11-21,Chelsea,1506.1,match
+2026-11-21,Leeds,1463.4,match
+2026-11-21,Coventry,1371.0,match
+2026-11-21,Crystal Palace,1423.1,match
+2026-11-21,Tottenham,1456.6,match
+2026-11-21,Ipswich,1365.5,match
+2026-11-21,Newcastle,1493.4,match
+2026-11-21,Arsenal,1703.1,match
+2026-11-22,Hull,1402.7,match
+2026-11-22,Brighton,1563.0,match
+2026-11-22,Liverpool,1617.4,match
+2026-11-22,Man United,1512.6,match
+2026-11-23,Brentford,1530.3,match
+2026-11-23,Everton,1482.1,match
+2026-11-27,Nott'm Forest,1475.0,match
+2026-11-27,Chelsea,1498.6,match
+2026-11-28,Leeds,1471.8,match
+2026-11-28,Coventry,1362.6,match
+2026-11-28,Man United,1497.6,match
+2026-11-28,Brentford,1545.3,match
+2026-11-28,Ipswich,1368.3,match
+2026-11-28,Aston Villa,1538.1,match
+2026-11-29,Everton,1484.1,match
+2026-11-29,Liverpool,1615.4,match
+2026-11-29,Brighton,1553.2,match
+2026-11-29,Newcastle,1503.2,match
+2026-11-29,Crystal Palace,1414.3,match
+2026-11-29,Hull,1411.5,match
+2026-11-29,Fulham,1470.9,match
+2026-11-29,Bournemouth,1562.3,match
+2026-11-29,Sunderland,1390.5,match
+2026-11-29,Tottenham,1467.3,match
+2026-11-29,Arsenal,1701.5,match
+2026-11-29,Man City,1668.4,match
+2026-12-01,Coventry,1372.7,match
+2026-12-01,Ipswich,1358.1,match
+2026-12-02,Chelsea,1503.6,match
+2026-12-02,Crystal Palace,1409.4,match
+2026-12-02,Hull,1412.0,match
+2026-12-02,Nott'm Forest,1474.5,match
+2026-12-02,Liverpool,1618.1,match
+2026-12-02,Sunderland,1387.9,match
+2026-12-02,Man City,1673.0,match
+2026-12-02,Leeds,1467.2,match
+2026-12-02,Aston Villa,1543.6,match
+2026-12-02,Everton,1478.6,match
+2026-12-02,Bournemouth,1561.3,match
+2026-12-02,Brighton,1554.3,match
+2026-12-02,Brentford,1547.7,match
+2026-12-02,Arsenal,1699.0,match
+2026-12-02,Newcastle,1509.7,match
+2026-12-02,Man United,1491.1,match
+2026-12-03,Tottenham,1466.6,match
+2026-12-03,Fulham,1471.7,match
+2026-12-05,Chelsea,1519.4,match
+2026-12-05,Liverpool,1602.2,match
+2026-12-05,Aston Villa,1540.2,match
+2026-12-05,Crystal Palace,1412.9,match
+2026-12-05,Bournemouth,1544.4,match
+2026-12-05,Hull,1428.9,match
+2026-12-05,Leeds,1471.6,match
+2026-12-05,Ipswich,1353.7,match
+2026-12-05,Man United,1497.5,match
+2026-12-05,Coventry,1366.3,match
+2026-12-05,Nott'm Forest,1475.3,match
+2026-12-05,Brighton,1553.4,match
+2026-12-05,Brentford,1549.5,match
+2026-12-05,Man City,1671.2,match
+2026-12-06,Everton,1477.5,match
+2026-12-06,Fulham,1472.7,match
+2026-12-06,Newcastle,1499.0,match
+2026-12-06,Sunderland,1398.6,match
+2026-12-06,Tottenham,1470.3,match
+2026-12-06,Arsenal,1695.3,match
