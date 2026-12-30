@@ -1,5 +1,5 @@
 import { NextResponse, type NextRequest } from "next/server";
-import { SESSION_COOKIE, safeEqual, sessionToken } from "@/lib/auth";
+import { GUEST_PREFIX, SESSION_COOKIE, safeEqual, sessionToken, validGuest } from "@/lib/auth";
 
 // Runs before every page (static ones included). No valid session cookie -> login page.
 export async function proxy(request: NextRequest) {
@@ -10,9 +10,11 @@ export async function proxy(request: NextRequest) {
   }
   const cookie = request.cookies.get(SESSION_COOKIE)?.value ?? "";
   if (safeEqual(cookie, await sessionToken(password))) return NextResponse.next();
+  if (await validGuest(cookie)) return NextResponse.next();
 
   const login = new URL("/login", request.url);
   if (request.nextUrl.pathname !== "/") login.searchParams.set("next", request.nextUrl.pathname);
+  if (cookie.startsWith(GUEST_PREFIX)) login.searchParams.set("expired", "1");
   return NextResponse.redirect(login);
 }
 

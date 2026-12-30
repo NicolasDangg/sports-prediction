@@ -6,6 +6,13 @@ Closing Line forecasts **Premier League football** and **ATP tennis** matches, p
 
 Dashboard: [sports-prediction-theta.vercel.app](https://sports-prediction-theta.vercel.app) (password-protected)
 
+## For VinUni interviewers
+
+- Live site: [sports-prediction-theta.vercel.app](https://sports-prediction-theta.vercel.app)
+- Guest password: `VINUNICECS26`
+
+The guest password works until **6 January 2027** (end of day, Vietnam time), then stops working by itself.
+
 ---
 
 ## Why

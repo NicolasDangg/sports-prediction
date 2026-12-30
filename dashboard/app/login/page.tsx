@@ -3,8 +3,8 @@ import LoginForm from "./LoginForm";
 
 export const metadata = { title: "Sign in · Closing Line" };
 
-export default async function LoginPage({ searchParams }: { searchParams: Promise<{ next?: string }> }) {
-  const { next } = await searchParams;
+export default async function LoginPage({ searchParams }: { searchParams: Promise<{ next?: string; expired?: string }> }) {
+  const { next, expired } = await searchParams;
   return (
     <main id="main" className="grid min-h-[100dvh] grid-cols-1 lg:grid-cols-[1.1fr_1fr]">
       {/* Left: quiet brand panel with a drawn bankroll line */}
@@ -46,6 +46,9 @@ export default async function LoginPage({ searchParams }: { searchParams: Promis
           <p className="text-xs font-medium uppercase tracking-[0.14em] text-ink-3">Private dashboard</p>
           <h2 className="mt-2 text-[26px] font-semibold leading-tight tracking-tighter text-ink">Sign in</h2>
           <p className="mb-8 mt-2 text-[14px] leading-relaxed text-ink-3">Enter the password to see the wallets, bets and model.</p>
+          {expired && (
+            <p role="status" className="-mt-4 mb-6 text-[13px] text-down">Guest access has ended. Thanks for taking a look.</p>
+          )}
           <LoginForm next={safeNext(next)} />
         </div>
       </section>
